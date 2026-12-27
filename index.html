@@ -141,7 +141,7 @@
   /* STATS STRIP */
   .stats {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     background: var(--bg-card);
     border: 1px solid var(--rule);
     border-radius: 10px;
@@ -394,11 +394,6 @@
     .container { padding: 20px 16px 52px; }
     .hero { padding: 30px 24px; }
     .hero__name { font-size: 36px; }
-    .stats { grid-template-columns: repeat(3, 1fr); }
-    .stats__cell:nth-child(3) { border-right: none; }
-    .stats__cell:nth-child(1),
-    .stats__cell:nth-child(2),
-    .stats__cell:nth-child(3) { border-bottom: 1px solid var(--rule); }
     .creds { grid-template-columns: 1fr; }
     .contact { grid-template-columns: 1fr 1fr; }
     table { font-size: 14px; }
@@ -413,9 +408,7 @@
     .stats__cell:nth-child(2) { border-right: none; }
     .stats__cell:nth-child(3) { border-right: 1px solid var(--rule); }
     .stats__cell:nth-child(1),
-    .stats__cell:nth-child(2),
-    .stats__cell:nth-child(3),
-    .stats__cell:nth-child(4) { border-bottom: 1px solid var(--rule); }
+    .stats__cell:nth-child(2) { border-bottom: 1px solid var(--rule); }
   }
 </style>
 </head>
@@ -437,7 +430,6 @@
     <div class="stats__cell"><div class="stats__num">3</div><div class="stats__label">Shipped</div></div>
     <div class="stats__cell"><div class="stats__num">6</div><div class="stats__label">Planned</div></div>
     <div class="stats__cell"><div class="stats__num">3</div><div class="stats__label">Stacked certifications</div></div>
-    <div class="stats__cell"><div class="stats__num">30+</div><div class="stats__label">Discovery conversations</div></div>
   </div>
 
   <!-- SECTION 1 · MISSION -->
